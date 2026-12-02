@@ -12,6 +12,12 @@
 > （编译机 glibc ≤ 运行机 glibc 即可），与发行版无关。2.17 是主流系统的最低公约数，
 > 一档通吃，无需多档。
 
+## 文档
+
+- [设计决策：glibc 基线与 Redis 分发策略](docs/design-decisions.md)
+- [构建体系：CentOS 7 基线、RPATH 与零依赖打包](docs/build-system.md)
+- [真机验证：测试矩阵、结果与盲区](docs/testing.md)
+
 ## 产物
 
 每次构建产出（以 `7.4.1` 为例）：
